@@ -1,0 +1,5 @@
+firmware/esp32_power_monitor/config.h
+.DS_Store
+*.swp
+*.swo
+
